@@ -1,6 +1,6 @@
 <p>
   <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/">
-    <img src="media/banner.svg" width="1200" alt="Hi, I'm Tristan. Analyst. SQL, Python, Power BI, BigQuery and Excel." />
+    <img src="media/banner.svg" width="1200" alt="Hi, I'm Tristan" />
   </a>
 </p>
 
@@ -13,10 +13,10 @@ I'm now looking to get back into working as part of a team. Feel free to get in 
 <h2><img src="media/dwarf-chop.gif" height="44" align="middle" alt="" /> What I'm working on</h2>
 
 <p>
-  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/league/"><img src="media/card-player-behaviour.svg" width="49%" alt="Player Behaviour Analysis" /></a>
-  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/carbon/"><img src="media/card-clean-power.svg" width="49%" alt="Clean Power 2030" /></a>
-  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/climate-risk/"><img src="media/card-climate-risk.svg" width="49%" alt="UK Climate Risk" /></a>
-  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/tiny-summit.html"><img src="media/card-tiny-summit.svg" width="49%" alt="Tiny Summit" /></a>
+  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/league/"><img src="media/project-player-behaviour.svg" width="24%" alt="Player Behaviour Analysis" /></a>
+  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/carbon/"><img src="media/project-clean-power.svg" width="24%" alt="Clean Power 2030" /></a>
+  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/climate-risk/"><img src="media/project-climate-risk.svg" width="24%" alt="UK Climate Risk" /></a>
+  <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/tiny-summit.html"><img src="media/project-tiny-summit.svg" width="24%" alt="Tiny Summit" /></a>
 </p>
 
 <h2><img src="media/dwarf-dig.gif" height="44" align="middle" alt="" /> Tech stack</h2>
