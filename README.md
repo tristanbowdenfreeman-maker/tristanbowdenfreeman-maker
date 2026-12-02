@@ -1,6 +1,6 @@
 <p>
   <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/">
-    <img src="media/banner.svg" width="1200" alt="Hi, I'm Tristan" />
+    <img src="media/banner-v2.svg" width="1200" alt="Hi, I'm Tristan" />
   </a>
 </p>
 
