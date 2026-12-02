@@ -27,7 +27,7 @@ I'm now looking to get back into working as part of a team. Feel free to get in 
 
 <img src="media/contributions.svg" width="100%" alt="Tristan's GitHub contributions over the last year" />
 
-<h2>Get in touch</h2>
+<h2><img src="media/dwarf-phone.gif" height="44" align="middle" alt="" /> Get in touch</h2>
 
 **Email:** [tristanbowdenfreeman@gmail.com](mailto:tristanbowdenfreeman@gmail.com)<br />
 **Phone:** 07496 852532<br />
