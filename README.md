@@ -10,7 +10,7 @@ I'm happiest when I'm working something out from the data, whether that's my tra
 
 I'm now looking to get back into working as part of a team. Feel free to get in touch.
 
-<h2><img src="media/dwarf-chop.gif" height="44" align="middle" alt="" /> What I'm working on</h2>
+<h2><img src="media/dwarf-chopping.gif" height="44" align="middle" alt="" /> What I'm working on</h2>
 
 <p>
   <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/league/"><img src="media/project-player-behaviour.svg" width="24%" alt="Player Behaviour Analysis" /></a>
@@ -19,7 +19,7 @@ I'm now looking to get back into working as part of a team. Feel free to get in 
   <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/tiny-summit.html"><img src="media/project-tiny-summit.svg" width="24%" alt="Tiny Summit" /></a>
 </p>
 
-<h2><img src="media/dwarf-dig.gif" height="44" align="middle" alt="" /> Tech stack</h2>
+<h2><img src="media/dwarf-digging.gif" height="44" align="middle" alt="" /> Tech stack</h2>
 
 <img src="media/tech-stack.svg" width="560" alt="SQL, BigQuery, Python, dbt, DuckDB, Power BI, Excel, C# and Unity" />
 
