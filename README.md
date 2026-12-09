@@ -8,7 +8,7 @@
 
 I'm happiest when I'm working something out from the data, whether that's my training at the gym, the games I play or a problem at work. Every project here started as something I was curious about and wanted to learn how to build.
 
-I'm now looking to get back into working as part of a team. Feel free to get in touch.
+I'm now looking for a business analyst role as part of a team. Feel free to get in touch.
 
 <h2><img src="media/dwarf-chopping.gif" height="44" align="middle" alt="" /> What I'm working on</h2>
 
