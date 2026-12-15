@@ -4,6 +4,8 @@
   </a>
 </p>
 
+<h3 align="center">👋 Recruiters: <a href="https://tristanbowdenfreeman-maker.github.io/tiny-summit/">see my portfolio here →</a></h3>
+
 <h2>About me</h2>
 
 I'm happiest when I'm working something out from the data, whether that's my training at the gym, the games I play or a problem at work. Every project here started as something I was curious about and wanted to learn how to build.
